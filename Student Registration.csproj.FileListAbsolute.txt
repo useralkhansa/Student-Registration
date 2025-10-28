@@ -1,0 +1,11 @@
+C:\Users\AL-RAHAL\source\repos\Student Registration\Student Registration\bin\Debug\Student Registration.exe.config
+C:\Users\AL-RAHAL\source\repos\Student Registration\Student Registration\bin\Debug\Student Registration.exe
+C:\Users\AL-RAHAL\source\repos\Student Registration\Student Registration\bin\Debug\Student Registration.pdb
+C:\Users\AL-RAHAL\source\repos\Student Registration\Student Registration\obj\Debug\Student Registration.csproj.AssemblyReference.cache
+C:\Users\AL-RAHAL\source\repos\Student Registration\Student Registration\obj\Debug\Student Registration.csproj.SuggestedBindingRedirects.cache
+C:\Users\AL-RAHAL\source\repos\Student Registration\Student Registration\obj\Debug\Student_Registration.frmRegistration.resources
+C:\Users\AL-RAHAL\source\repos\Student Registration\Student Registration\obj\Debug\Student_Registration.Properties.Resources.resources
+C:\Users\AL-RAHAL\source\repos\Student Registration\Student Registration\obj\Debug\Student Registration.csproj.GenerateResource.cache
+C:\Users\AL-RAHAL\source\repos\Student Registration\Student Registration\obj\Debug\Student Registration.csproj.CoreCompileInputs.cache
+C:\Users\AL-RAHAL\source\repos\Student Registration\Student Registration\obj\Debug\Student Registration.exe
+C:\Users\AL-RAHAL\source\repos\Student Registration\Student Registration\obj\Debug\Student Registration.pdb
